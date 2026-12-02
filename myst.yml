@@ -22,7 +22,20 @@ project:
         - title: Materias
           children:
             - file: plan_2021/materias/matematica_i.md
-
+    - title: Guías
+      children:
+#        - file: guias/indice.md
+        - file: guias/bash.md
+        - file: guias/git.md
+        - file: guias/git_avanzado.md
+        - file: guias/github.md
+        - file: guias/doxygen.md
+        - file: guias/markdown.md
+        - file: guias/vscode.md
+#        - file: guias/herramientas.md
+        - file: guias/gcc.md
+        - file: guias/proposicional.md
+        - file: guias/ia_aprendizaje.md
 site:
   template: book-theme
   logo: ./img/unrn-ic_big.svg
